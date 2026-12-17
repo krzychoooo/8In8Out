@@ -12,3 +12,7 @@
 * Communication takes place via the I2C bus.
 * The module features I2C bus isolation based on Texas Instruments ISO1540 devices.
 * The I2C bus address can be configured using solder jumpers.
+
+Available on GitHub:
+* KiCad symbol and footprint libraries. 
+* A sample application demonstrating the module's usage. 
